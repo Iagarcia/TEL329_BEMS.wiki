@@ -40,3 +40,22 @@ $ sudo dd if=~/Downloads/<image-file> of=<drive address> bs=32M status=progress
 ```
 $ sync
 ```
+
+Now the SD Card is ready to be inserted on Raspi3
+
+Default User: ubuntu
+
+Default Password: ubuntu
+
+
+* 6. Some utilities
+Change keyboard layout
+```
+$ sudo dpkg-reconfigure keyboard-configuration
+```
+Reboot
+
+Configure Wifi. First Look for Networks
+```
+$ 
+```
