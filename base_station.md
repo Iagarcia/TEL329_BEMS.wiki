@@ -21,14 +21,14 @@ $ lsblk -p
 
 Look for SD card, for example **/dev/mmcblk1**
 
-* 3. Unmount Disc (For /dev/mmcblk1)
+* 3. Unmount Disc
 ```
-$ umount /dev/mmcblk1
+$ umount <path drive address>
 ```
 
 * 4. Flash SD Card (If file in .xz)
 ```
-$ xzcat ~/Downloads/<image-file.xz> | sudo dd of=<drive address> bs=32M status=progress
+$ xzcat ~/Downloads/<image-file.xz> | sudo dd of=<path drive address> bs=32M status=progress
 ```
 (Else)
 ```
