@@ -6,13 +6,13 @@ There are two objectives:
 * Select Hardware and OS for MQTT's Broker Server.
 * Implement MQTT Server
 
-## Install Ubuntu Server on Raspberry Pi 3
-Here is the [Oficial Documentation](https://ubuntu.com/download/raspberry-pi)
+## Install OS on Raspberry Pi 3
 
-* 1. Download 
-```
-$ wget http://cdimage.ubuntu.com/releases/19.10.1/release/ubuntu-19.10.1-preinstalled-server-arm64+raspi3.img.xz?_ga=2.46361508.2043184029.1580670267-1861567525.1579569993
-```
+* 1. Download
+
+Here is the [Oficial Ubuntu Server Download](https://ubuntu.com/download/raspberry-pi)
+
+Here is the [Oficial Raspbian Download](https://www.raspberrypi.org/downloads/raspbian/)
 
 * 2. Check SD Card
 ```
@@ -43,19 +43,11 @@ $ sync
 
 Now the SD Card is ready to be inserted on Raspi3
 
-Default User: ubuntu
+* 6. Some Raspbian utilities
 
-Default Password: ubuntu
+[Manage Users](https://www.raspberrypi.org/documentation/linux/usage/users.md)
 
+[Configure SO (Keyboard, Network, etc)](https://www.raspberrypi.org/documentation/configuration/raspi-config.md)
 
-* 6. Some utilities
-Change keyboard layout
-```
-$ sudo dpkg-reconfigure keyboard-configuration
-```
-Reboot
-
-Configure Wifi. First Look for Networks
-```
-$ 
-```
+## Implement MQTT Server
+It will be user [Mosquito Orable](https://mosquitto.org/blog/2013/01/mosquitto-debian-repository/)
