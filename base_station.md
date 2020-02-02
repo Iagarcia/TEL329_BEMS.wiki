@@ -50,4 +50,4 @@ Now the SD Card is ready to be inserted on Raspi3
 [Configure SO (Keyboard, Network, etc)](https://www.raspberrypi.org/documentation/configuration/raspi-config.md)
 
 ## Implement MQTT Server
-It will be user [Mosquito Orable](https://mosquitto.org/blog/2013/01/mosquitto-debian-repository/)
+It will be used [Mosquito Oracle for Raspbian](https://mosquitto.org/blog/2013/01/mosquitto-debian-repository/)
