@@ -11,5 +11,5 @@ poner imagen y explicar la wa
 # Project Documentation
 
 ## Sensing Region
-## Base Station
+## [Base Station](base_station)
 ## User Interface
