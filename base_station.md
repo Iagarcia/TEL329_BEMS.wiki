@@ -50,4 +50,28 @@ Now the SD Card is ready to be inserted on Raspi3
 [Configure SO (Keyboard, Network, etc)](https://www.raspberrypi.org/documentation/configuration/raspi-config.md)
 
 ## Implement MQTT Server
-It will be used [Mosquito Oracle for Raspbian](https://mosquitto.org/blog/2013/01/mosquitto-debian-repository/)
+It will be used Mosquito Oracle for Ubuntu Server
+
+* 1. Install
+```
+$ sudo snap install mosquitto
+```
+The status will be "running" after installation
+
+* 2. Manage Service
+```
+$ sudo systemctl status snap.mosquitto.mosquitto.service
+$ sudo systemctl start snap.mosquitto.mosquitto.service
+$ sudo systemctl stop snap.mosquitto.mosquitto.service
+$ sudo journalctl -f -u snap.mosquitto.mosquitto.service
+```
+
+* 3. Subscribe to a Topic
+```
+$ mosquitto_sub -h <BROKER_IP> -t <TOPIC>
+```
+
+* 4. Publish in a Topic
+```
+$ mosquitto_pub -h <BROKER_IP> -t <TOPIC> -m <MESSAGE>
+```
